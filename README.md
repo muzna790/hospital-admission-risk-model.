@@ -29,6 +29,7 @@ in this repository. See `data/README.md` for the variable dictionary.
 2. **Model building**
    - Tested an age × severity interaction (contrast test, non-significant
      but retained on clinical/graphical grounds).
+     ![Interaction Age*Severity](figures/interaction%20age%20and%20severity.png.png)
    - Investigated temperature's relationship with admission using quartile
      grouping, then confirmed a **U-shaped (non-linear) association** using
      a quadratic term and fractional polynomial plots.
@@ -38,14 +39,20 @@ in this repository. See `data/README.md` for the variable dictionary.
    - Discrimination: ROC curve, AUC.
    - Calibration: Hosmer-Lemeshow test, calibration belt, decile calibration
      plots (`pmcalplot`), bootstrap internal validation (`bsvalidation`).
+     ![ROC curve Hospital A ](figures/Roc%20Curve%20Hospital%20A.png)
+     ![Bootstrap Calibration hospital A](figures/bootstrap calibration hospital A.png)
+     ![Calibration Plot Hospital A](figures/calibration plot (hospital A).png)
 4. **External validation (Hospital B)**
    - Applied the Hospital A model directly to Hospital B and re-assessed
      discrimination and calibration.
+     ![ROC curve - Hospital A model on Hospital B](figures/ROC curve - Hospital A model on Hospital B.png)
+    
 5. **Recalibration**
    - Since discrimination held up but calibration did not, the model's
      **intercept was re-estimated on Hospital B** (linear predictor's slope
      held fixed) — a standard, lightweight fix for transporting a risk model
      to a new setting without rebuilding it from scratch.
+     ![Comparison ](figures/comparison.png)
 
 ## Key Findings
 
