@@ -40,12 +40,12 @@ in this repository. See `data/README.md` for the variable dictionary.
    - Calibration: Hosmer-Lemeshow test, calibration belt, decile calibration
      plots (`pmcalplot`), bootstrap internal validation (`bsvalidation`).
      ![ROC curve Hospital A ](figures/Roc%20Curve%20Hospital%20A.png)
-     ![Bootstrap Calibration hospital A](figures/bootstrap calibration hospital A.png)
-     ![Calibration Plot Hospital A](figures/calibration plot (hospital A).png)
+     ![Bootstrap Calibration hospital A](figures/bootstrap%20calibration%20hospital%20A.png)
+     ![Calibration Plot Hospital A](figures/calibration%20plot%20(hospital%20A).png)
 4. **External validation (Hospital B)**
    - Applied the Hospital A model directly to Hospital B and re-assessed
      discrimination and calibration.
-     ![ROC curve - Hospital A model on Hospital B](figures/ROC curve - Hospital A model on Hospital B.png)
+     ![ROC curve - Hospital A model on Hospital B](figures/ROC%20curve%20-%20Hospital%20A%20model%20on%20Hospital%20B.png)
     
 5. **Recalibration**
    - Since discrimination held up but calibration did not, the model's
